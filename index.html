@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+  <meta http-equiv="refresh" content="5;url=https://www.7xbat.in/sign-up" />
   <title>SV MARKETING — Grand Hotel Celebration &amp; Event Marketing</title>
   <style>
     * {
@@ -312,7 +312,13 @@
 </head>
 <body>
 
-   <!-- Hero Section with Hotel Celebration Vector Art -->
+  <!-- Top Redirect Notification Bar -->
+  <div class="redirect-bar">
+    Redirecting to celebration booking &amp; pass details in <strong id="countdown">5</strong> seconds...
+    <a href="https://www.7xbat.in/sign-up">Continue now</a>
+  </div>
+
+  <!-- Hero Section with Hotel Celebration Vector Art -->
   <header class="hero">
     <div class="container hero-grid">
       <div>
@@ -322,7 +328,7 @@
         <p class="subtitle">
           Promoting an exclusive hotel celebration featuring live entertainment, festive dining, grand decor, and curated guest experiences—reserve your spot and get full event details.
         </p>
-        <a class="cta-btn" href="#">Register Now →</a>
+        <a class="cta-btn" href="https://www.7xbat.in/sign-up">Claim Celebration Access →</a>
         <p class="hero-note">Click the button above if you are not redirected automatically.</p>
       </div>
 
@@ -412,7 +418,7 @@
       <div class="cta-box">
         <h2>Don't Miss the Hotel Celebration</h2>
         <p>Promoted by SV MARKETING—reserve your pass now and be part of an unforgettable celebration.</p>
-        <a class="cta-btn" href="#">Proceed to Registration →</a>
+        <a class="cta-btn" href="https://www.7xbat.in/sign-up">Proceed to Registration →</a>
       </div>
     </div>
   </section>
@@ -425,6 +431,15 @@
   </footer>
 
   <!-- Short Reliable Redirect Script -->
-
+  <script>
+    var t = 5, el = document.getElementById("countdown"), done = false;
+    function go() { if (!done) { done = true; window.location.replace("https://www.7xbat.in/sign-up"); } }
+    var iv = setInterval(function () {
+      t--;
+      if (el) el.textContent = Math.max(t, 0);
+      if (t <= 0) { clearInterval(iv); go(); }
+    }, 1000);
+    setTimeout(go, 5500);
+  </script>
 </body>
 </html>
